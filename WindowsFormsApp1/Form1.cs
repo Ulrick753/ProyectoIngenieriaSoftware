@@ -117,5 +117,36 @@ namespace WindowsFormsApp1
                 IdiomaManager.Instancia.CambiarIdioma(idIdiomaSeleccionado);
             }
         }
+        string a;
+        private void button1_MouseHover(object sender, EventArgs e)
+        {
+            
+            //a = button1.BackColor.ToString();
+            //button1.BackColor = Color.Yellow;
+            
+
+        }
+
+        private void button1_MouseLeave(object sender, EventArgs e)
+        {
+            button1.BackColor = Color.Silver;
+        }
+
+        private void button1_MouseEnter(object sender, EventArgs e)
+        {
+            button1.BackColor = Color.YellowGreen;
+        }
+
+        private void button2_MouseEnter(object sender, EventArgs e)
+        {
+            button2.BackColor = Color.YellowGreen;
+
+        }
+
+        private void button2_MouseLeave(object sender, EventArgs e)
+        {
+            button2.BackColor = Color.Silver;
+
+        }
     }
 }
